@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="hero.svg" alt="Akram Hossain — full-stack developer, SaaS and AI systems" width="100%">
+<img src="hero.svg" alt="Akram Hossain — full-stack developer, AI agents and SaaS platforms" width="100%">
 
 <br>
 
@@ -19,41 +19,98 @@
 
 Full-stack developer, 7+ years, based in Bogura, Bangladesh.
 
-I'm one of the lead developers on **[sohozkaj.com](https://sohozkaj.com)** — an AI SaaS used by
-**60,000+** photo studios and computer shops across Bangladesh. One place for passport and
-visa photo editing, AI-generated Bangla documents, print media, question papers, and 80+
-free tools. Built for shops that need the job done in one click, not a design degree.
+I build and lead SaaS products for the Bangladeshi market — the kind used daily by shops,
+clinics and studios that can't afford downtime or a learning curve. Five products, one
+stack discipline: ship fast, keep it simple enough that a shopkeeper can use it unaided.
 
-That product is closed source, so what's on this profile is the part I can show:
-client projects, tools I built for myself, and things I work out in public.
-
-<br>
-
-## ◆ CURRENT BUILD
-
-> ### [Daily Hisab · দৈনিক হিসাব](https://github.com/Akram-hossain/Daily-Hisab)
->
-> A daily expense and income manager for Android and iPhone, in English and Bangla.
->
-> **Fully offline by design.** Every figure lives in a SQLite file on the phone; nothing is
-> transmitted anywhere. Data leaves only when you tap export and choose an app from the
-> system share sheet — the same way WhatsApp hands a file to Drive. For household
-> budgeting, that privacy guarantee is the feature.
-
-<sub>`Flutter` · `Dart` · `SQLite` (sqflite, WebAssembly + IndexedDB on web) · `PDF export` · `EN/বাংলা localisation` · `GitHub Actions → signed APKs`</sub>
+Lately most of my attention goes to **AI agent workflows** — orchestrating multi-step
+tool-calling pipelines that do real work inside these products rather than demoing well.
 
 <br>
 
-## ◆ SELECTED WORK
+## ◆ SHIPPING NOW
 
-| | Project | What it is |
-| :--: | --- | --- |
-| `01` | **[sohozkaj.com](https://sohozkaj.com)** ↗ | AI SaaS for photo studios and computer shops. 60,000+ users. Closed source. |
-| `02` | **[Daily Hisab](https://github.com/Akram-hossain/Daily-Hisab)** | Offline-first expense manager. Flutter, SQLite, bilingual EN/বাংলা. |
-| `03` | **[Claude Limit Checker](https://github.com/Akram-hossain/Claude-Limit-Checker)** | Native macOS utility tracking daily and weekly usage limits. |
-| `04` | **[Invoice Generator](https://github.com/Akram-hossain/Invoice-generator)** | Browser-based invoice tool built for a client. |
-| `05` | **[Lab Report Cover Page Generator](https://github.com/Akram-hossain/Lab-Report-Cover-Page-Generator)** | Cover pages for Pundra University students. TypeScript. |
-| `06` | **[nayan-akram.vercel.app](https://nayan-akram.vercel.app/)** ↗ | Portfolio and longer-form write-ups. |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🅐 [sohozkaj.com](https://sohozkaj.com)
+**AI photo & document studio**
+
+Passport and visa photo editing, AI-generated Bangla documents, print media, question
+papers, 80+ tools. One click, no design skill.
+
+`60,000+ users`
+
+</td>
+<td width="33%" valign="top">
+
+### 🅑 [beponi.com](https://beponi.com)
+**Retail POS & inventory**
+
+Billing, stock, instalments, online orders and profit reporting for Bangladeshi retail.
+
+`30-day free trial`
+
+</td>
+<td width="33%" valign="top">
+
+### 🅒 [onehealth.bd](https://onehealth.bd)
+**Doctor booking & records**
+
+Find doctors by specialty and area, book online, watch your live queue position, keep
+family prescriptions.
+
+`telemedicine`
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+### 🅓 medhabi.bd
+**Education platform**
+
+<!-- TODO: one line on what Medhabi does -->
+
+`in development`
+
+</td>
+<td width="33%" valign="top">
+
+### 🅔 ashroy.bd
+**Housing platform**
+
+<!-- TODO: one line on what Ashroy does -->
+
+`in development`
+
+</td>
+<td width="33%" valign="top">
+
+### 🅕 [Daily Hisab](https://github.com/Akram-hossain/Daily-Hisab)
+**Offline expense manager**
+
+Android and iPhone, English and বাংলা. Every figure stays in SQLite on the phone —
+nothing is transmitted anywhere.
+
+`open source`
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## ◆ SYSTEMS I BUILD
+
+| | |
+| --- | --- |
+| `AI AGENTS` | Multi-step agent workflows — tool calling, orchestration, structured output |
+| `RAG` | Retrieval pipelines over private document sets |
+| `AUTOMATION` | Queues, background jobs, scheduled pipelines |
+| `SAAS` | Multi-tenant architecture, billing, role-based access |
+| `MOBILE` | Offline-first apps with local persistence and sync |
 
 <br>
 
@@ -66,6 +123,17 @@ client projects, tools I built for myself, and things I work out in public.
 | **Mobile** | `Flutter` `Dart` |
 | **Data & tooling** | `SQLite` `MySQL` `Git` `GitHub Actions` |
 | **Beyond code** | Team leadership · project management |
+
+<br>
+
+## ◆ OPEN SOURCE
+
+| | Project | What it is |
+| :--: | --- | --- |
+| `01` | **[Daily Hisab](https://github.com/Akram-hossain/Daily-Hisab)** | Offline-first expense manager. Flutter, SQLite, bilingual EN/বাংলা. |
+| `02` | **[Claude Limit Checker](https://github.com/Akram-hossain/Claude-Limit-Checker)** | Native macOS utility tracking daily and weekly usage limits. |
+| `03` | **[Invoice Generator](https://github.com/Akram-hossain/Invoice-generator)** | Browser-based invoice tool built for a client. |
+| `04` | **[Lab Report Cover Page Generator](https://github.com/Akram-hossain/Lab-Report-Cover-Page-Generator)** | Cover pages for Pundra University students. TypeScript. |
 
 <br>
 
