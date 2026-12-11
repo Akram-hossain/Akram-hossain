@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="135" height="42"
+     viewBox="0 0 135 42" role="img" aria-label="STACK">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="134" height="41" rx="9"
+        fill="#0b1220" stroke="#1e3a5f"/>
+  <rect x="9" y="9" width="4" height="24" rx="2" fill="url(#g)"/>
+  <text x="25" y="26.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13"
+        fill="#22d3ee">◆</text>
+  <text x="45" y="26.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15"
+        font-weight="700" letter-spacing="3.2" fill="#e2e8f0">STACK</text>
+</svg>
