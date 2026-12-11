@@ -19,9 +19,9 @@
 
 Full-stack developer, 7+ years, based in Bogura, Bangladesh.
 
-I build and lead SaaS products for the Bangladeshi market — the kind used daily by shops,
-clinics and studios that can't afford downtime or a learning curve. Five products, one
-stack discipline: ship fast, keep it simple enough that a shopkeeper can use it unaided.
+I build and lead SaaS products for the Bangladeshi market — five of them live, serving
+photo studios, retail shops, clinics, teachers and landlords. All of it in Bangla first,
+built for people who can't afford downtime or a learning curve.
 
 Lately most of my attention goes to **AI agent workflows** — orchestrating multi-step
 tool-calling pipelines that do real work inside these products rather than demoing well.
@@ -68,22 +68,24 @@ family prescriptions.
 <tr>
 <td width="33%" valign="top">
 
-### 🅓 medhabi.bd
-**Education platform**
+### 🅓 [medhabi.bd](https://medhabi.bd)
+**Exam platform for teachers**
 
-<!-- TODO: one line on what Medhabi does -->
+Question bank, auto paper generation, OMR design and scanning, online exams and results —
+question to result in one place.
 
-`in development`
+`500+ teachers`
 
 </td>
 <td width="33%" valign="top">
 
-### 🅔 ashroy.bd
-**Housing platform**
+### 🅔 [ashroy.bd](https://ashroy.bd)
+**Property & rent management**
 
-<!-- TODO: one line on what Ashroy does -->
+Rent collection over bKash and Nagad, automatic invoices, contracts, maintenance and
+association accounts. Separate views for owner, tenant, manager and committee.
 
-`in development`
+`1 building free forever`
 
 </td>
 <td width="33%" valign="top">
