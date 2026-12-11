@@ -101,6 +101,8 @@ association accounts. Views for owner, tenant, manager and committee.
 </td>
 <td width="33%" valign="top">
 
+<img src="icons/dailyhisab.png" width="34" align="left" hspace="10">
+
 ### [Daily Hisab](https://github.com/Akram-hossain/Daily-Hisab)
 **Offline expense manager**
 
