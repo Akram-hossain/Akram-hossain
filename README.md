@@ -35,9 +35,7 @@ tool-calling pipelines that do real work inside these products rather than demoi
 <tr>
 <td width="33%" valign="top">
 
-<img src="icons/sohozkaj.png" width="34" align="left" hspace="10">
-
-### [sohozkaj.com](https://sohozkaj.com)
+### <img src="icons/sohozkaj.png" width="26" align="middle">&nbsp; [sohozkaj.com](https://sohozkaj.com)
 **AI photo & document studio**
 
 Passport and visa photo editing, AI-generated Bangla documents, print media, question
@@ -48,9 +46,7 @@ papers, 80+ tools. One click, no design skill.
 </td>
 <td width="33%" valign="top">
 
-<img src="icons/beponi.png" width="34" align="left" hspace="10">
-
-### [beponi.com](https://beponi.com)
+### <img src="icons/beponi.png" width="26" align="middle">&nbsp; [beponi.com](https://beponi.com)
 **Retail POS & inventory**
 
 Billing, stock, instalments, online orders and profit reporting for Bangladeshi retail.
@@ -60,9 +56,7 @@ Billing, stock, instalments, online orders and profit reporting for Bangladeshi 
 </td>
 <td width="33%" valign="top">
 
-<img src="icons/onehealth.png" width="34" align="left" hspace="10">
-
-### [onehealth.bd](https://onehealth.bd)
+### <img src="icons/onehealth.png" width="26" align="middle">&nbsp; [onehealth.bd](https://onehealth.bd)
 **Doctor booking & records**
 
 Find doctors by specialty and area, book online, watch your live queue position, keep
@@ -75,9 +69,7 @@ family prescriptions.
 <tr>
 <td width="33%" valign="top">
 
-<img src="icons/medhabi.svg" width="34" align="left" hspace="10">
-
-### [medhabi.bd](https://medhabi.bd)
+### <img src="icons/medhabi.svg" width="26" align="middle">&nbsp; [medhabi.bd](https://medhabi.bd)
 **Exam platform for teachers**
 
 Question bank, auto paper generation, OMR design and scanning, online exams and results —
@@ -88,9 +80,7 @@ question to result in one place.
 </td>
 <td width="33%" valign="top">
 
-<img src="icons/ashroy.svg" width="34" align="left" hspace="10">
-
-### [ashroy.bd](https://ashroy.bd)
+### <img src="icons/ashroy.svg" width="26" align="middle">&nbsp; [ashroy.bd](https://ashroy.bd)
 **Property & rent management**
 
 Rent collection over bKash and Nagad, automatic invoices, contracts, maintenance and
@@ -101,9 +91,7 @@ association accounts. Views for owner, tenant, manager and committee.
 </td>
 <td width="33%" valign="top">
 
-<img src="icons/dailyhisab.png" width="34" align="left" hspace="10">
-
-### [Daily Hisab](https://github.com/Akram-hossain/Daily-Hisab)
+### <img src="icons/dailyhisab.png" width="26" align="middle">&nbsp; [Daily Hisab](https://github.com/Akram-hossain/Daily-Hisab)
 **Offline expense manager**
 
 Android and iPhone, English and বাংলা. Every figure stays in SQLite on the phone —
