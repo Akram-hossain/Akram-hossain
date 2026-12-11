@@ -10,6 +10,7 @@
 ![Next.js](https://img.shields.io/badge/Next.js-05080f?style=flat-square&logo=nextdotjs&logoColor=a78bfa)
 ![TypeScript](https://img.shields.io/badge/TypeScript-05080f?style=flat-square&logo=typescript&logoColor=a78bfa)
 ![Flutter](https://img.shields.io/badge/Flutter-05080f?style=flat-square&logo=flutter&logoColor=a78bfa)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-05080f?style=flat-square&logo=postgresql&logoColor=22d3ee)
 
 </div>
 
@@ -123,7 +124,8 @@ nothing is transmitted anywhere.
 | **Backend** | `Node.js` `Laravel` `PHP` `REST APIs` |
 | **Frontend** | `React` `Next.js` `TypeScript` `Tailwind` |
 | **Mobile** | `Flutter` `Dart` |
-| **Data & tooling** | `SQLite` `MySQL` `Git` `GitHub Actions` |
+| **Data** | `PostgreSQL` `MySQL` `SQLite` |
+| **Tooling** | `Git` `GitHub Actions` |
 | **Beyond code** | Team leadership · project management |
 
 <br>
